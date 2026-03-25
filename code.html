@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lush Gelato | The Juicy Experience</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be_Vietnam_Pro:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "secondary-dim": "#694a00",
+                        "on-primary-fixed-variant": "#5e002a",
+                        "outline": "#9a6881",
+                        "surface-container-low": "#ffecf2",
+                        "secondary-fixed-dim": "#feb700",
+                        "primary-fixed-dim": "#ff528f",
+                        "surface-variant": "#ffd0e5",
+                        "inverse-primary": "#fe4c8c",
+                        "on-secondary-fixed": "#463000",
+                        "error-container": "#fb5151",
+                        "primary": "#b50357",
+                        "on-primary-container": "#4c0021",
+                        "tertiary-container": "#91f78e",
+                        "inverse-surface": "#220216",
+                        "tertiary-dim": "#005d16",
+                        "on-primary": "#ffeff1",
+                        "error": "#b31b25",
+                        "secondary": "#785500",
+                        "primary-dim": "#9f004c",
+                        "surface-container-lowest": "#ffffff",
+                        "error-dim": "#9f0519",
+                        "outline-variant": "#d59db8",
+                        "on-tertiary-container": "#005e17",
+                        "on-tertiary": "#d1ffc8",
+                        "surface-bright": "#fff4f6",
+                        "on-tertiary-fixed": "#00480f",
+                        "on-background": "#492137",
+                        "surface-dim": "#ffc4e0",
+                        "on-surface": "#492137",
+                        "on-surface-variant": "#7c4d65",
+                        "secondary-fixed": "#ffc965",
+                        "tertiary-fixed-dim": "#83e881",
+                        "on-primary-fixed": "#000000",
+                        "on-error-container": "#570008",
+                        "on-secondary-fixed-variant": "#6b4b00",
+                        "tertiary-fixed": "#91f78e",
+                        "surface-container-high": "#ffd8e9",
+                        "primary-fixed": "#ff709d",
+                        "on-tertiary-fixed-variant": "#00691a",
+                        "tertiary": "#006b1b",
+                        "background": "#fff4f6",
+                        "on-error": "#ffefee",
+                        "primary-container": "#ff709d",
+                        "surface-container": "#ffe0ed",
+                        "secondary-container": "#ffc965",
+                        "surface": "#fff4f6",
+                        "on-secondary": "#fff1de",
+                        "inverse-on-surface": "#c48da8",
+                        "surface-container-highest": "#ffd0e5",
+                        "surface-tint": "#b50357",
+                        "on-secondary-container": "#5f4200"
+                    },
+                    fontFamily: {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Be Vietnam Pro"],
+                        "label": ["Be Vietnam Pro"]
+                    },
+                    borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .juicy-gradient {
+            background: linear-gradient(135deg, #b50357 0%, #ff709d 100%);
+        }
+        .matcha-gradient {
+            background: linear-gradient(135deg, #006b1b 0%, #91f78e 100%);
+        }
+        .mango-gradient {
+            background: linear-gradient(135deg, #785500 0%, #ffc965 100%);
+        }
+        .glass-card {
+            background: rgba(255, 244, 246, 0.8);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-xl shadow-sm">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-black text-[#FF4D8D] tracking-tighter font-headline">Lush Gelato</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-[#FF4D8D] font-extrabold scale-105 transition-transform duration-300 font-headline" href="#">Home</a>
+<a class="text-zinc-600 dark:text-zinc-400 font-medium hover:text-[#FF4D8D] hover:scale-110 transition-transform duration-300 font-headline" href="#">Products</a>
+<a class="text-zinc-600 dark:text-zinc-400 font-medium hover:text-[#FF4D8D] hover:scale-110 transition-transform duration-300 font-headline" href="#">Business</a>
+<a class="text-zinc-600 dark:text-zinc-400 font-medium hover:text-[#FF4D8D] hover:scale-110 transition-transform duration-300 font-headline" href="#">About</a>
+<a class="text-zinc-600 dark:text-zinc-400 font-medium hover:text-[#FF4D8D] hover:scale-110 transition-transform duration-300 font-headline" href="#">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-bold hover:scale-105 transition-transform duration-200">
+                Order Now
+            </button>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section: The Big Scoop -->
+<section class="relative px-6 py-20 max-w-7xl mx-auto overflow-hidden">
+<div class="grid lg:grid-cols-2 gap-12 items-center">
+<div>
+<span class="inline-block px-4 py-1 rounded-full bg-secondary-container text-on-secondary-container font-bold text-sm tracking-widest uppercase mb-6">
+                        Freshly Churned Daily
+                    </span>
+<h1 class="text-6xl md:text-8xl font-black font-headline tracking-tighter text-on-surface mb-6 leading-none">
+                        Unapologetically <span class="text-primary italic">Juicy.</span>
+</h1>
+<p class="text-xl text-on-surface-variant max-w-md mb-8">
+                        The world's first high-protein, artisanal gelato that tastes like a dream and fuels your hustle.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="juicy-gradient text-white px-8 py-4 rounded-full font-bold text-lg hover:scale-105 transition-transform">Explore Flavors</button>
+<button class="bg-surface-container-high text-on-surface px-8 py-4 rounded-full font-bold text-lg hover:bg-surface-container-highest transition-colors">Our Story</button>
+</div>
+</div>
+<div class="relative">
+<div class="aspect-square rounded-xl overflow-hidden shadow-2xl rotate-3 scale-105">
+<img class="w-full h-full object-cover" data-alt="Close-up of a vibrant pink berry gelato scoop in a designer glass bowl, soft afternoon light, high editorial food photography style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjr-pYN_DutgjzgvykBlW0D7-GvmYVw_0CktnlXIWkBU0FH2em-1AxV45hu2Fjr52wi7qDEbZrajMmyNFlt2jJ2dkOK2EQRURN1V8ivjPcu7AG10jhwhMAYhRd_dIHE1kADIhR36elWguADsYpGceAMYTFIY_4BG9Ixpsasodqr_iWdCd7qCwYh9gj9wLFxI7EldMUNHrBoP6ZH3FwEsxxmiNHd4O203r4KZLCW1cuRU2qysDXqRuCCrYveOVs3NlafwXGwX5j-7c"/>
+</div>
+<div class="absolute -bottom-10 -left-10 bg-tertiary-container p-8 rounded-xl shadow-xl -rotate-6 hidden md:block">
+<div class="text-4xl font-black font-headline text-on-tertiary-container">15g</div>
+<div class="text-sm font-bold uppercase tracking-widest text-on-tertiary-container">Protein Per Scoop</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Flavor Grid: The Gelato Scoop Carousel Style -->
+<section class="py-20 bg-surface-container-low px-6">
+<div class="max-w-7xl mx-auto">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="text-5xl font-black font-headline tracking-tighter">The Lineup</h2>
+<p class="text-on-surface-variant mt-2">Curated flavors for the modern palate.</p>
+</div>
+<div class="flex gap-2">
+<button class="p-4 rounded-full bg-surface-container-highest text-on-surface-variant hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="p-4 rounded-full bg-surface-container-highest text-on-surface-variant hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Berry Blush -->
+<div class="group relative bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+<div class="h-80 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Vibrant pink raspberry sorbet with fresh mint garnish, extremely detailed texture, bright summer lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBji83-ZQTlYxjW-arqGElOmRVuCLV7rVPL4fdehrczIudmVMZvk7xtWx9MKtjj7PoR9YTkUUvDYik5-A-LjGcfkjhghmbYNi1mGqh4RWhxPsTt5SkAAKsI4PNXJfbAiqWCYEhCGTNZcUo5MxqO9DppFU09HO5_f9A_ZEBek2cBrRW1C5gdhnruuXbuFIiKqy8zE0gOnCm8V4AY7R2y34hvb8JcRYdW1ARgQIHVHESMO8Skoi-W3217vIJu0UW9vsAqiRBx-Sd_f0E"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-2xl font-black font-headline">Berry Blush</h3>
+<span class="bg-primary-container text-on-primary-container px-3 py-1 rounded-full text-xs font-bold uppercase">Trending</span>
+</div>
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold text-sm">4.9 (2k+ reviews)</span>
+</div>
+<div class="grid grid-cols-2 gap-4 pt-4 border-t border-surface-container">
+<div>
+<div class="text-xs font-bold uppercase text-on-surface-variant">Protein</div>
+<div class="text-lg font-black text-primary">15g</div>
+</div>
+<div>
+<div class="text-xs font-bold uppercase text-on-surface-variant">Calories</div>
+<div class="text-lg font-black text-primary">120</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Vanilla Cloud -->
+<div class="group relative bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-2 mt-8 lg:mt-12">
+<div class="h-80 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Creamy white vanilla bean gelato with visible vanilla specks, soft cloud-like swirls, minimalist aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtsNJ6R50C3wL_mX3VuLUPoy9e_x2IFo0XCtQksMEaayN6sv6e0_NGA7PoBBoY5MVlGlB1TmYTDkvvR7BIKNn5apDtkIjyFWeF26-zdnssgflFXwXcDuVki2v8E6FdxxAzE-JU-KWHuKL6b8JqCNqnRWlhgG_HpqKb3hXdjhZYb3sXps6wV5XIgDgb6XS0V4cxrajpWEiUR-foPlU5qYHtQI4wS0KjbmM27g8ysoVN-XR2kdNG2jtWVIuhF4H9w-_r1aBY4kf_Ndg"/>
+</div>
+<div class="p-8">
+<h3 class="text-2xl font-black font-headline mb-4">Vanilla Cloud</h3>
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold text-sm">4.8 (1.5k+ reviews)</span>
+</div>
+<div class="grid grid-cols-2 gap-4 pt-4 border-t border-surface-container">
+<div>
+<div class="text-xs font-bold uppercase text-on-surface-variant">Protein</div>
+<div class="text-lg font-black text-primary">14g</div>
+</div>
+<div>
+<div class="text-xs font-bold uppercase text-on-surface-variant">Calories</div>
+<div class="text-lg font-black text-primary">110</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Matcha Muse -->
+<div class="group relative bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+<div class="h-80 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Artisanal green matcha gelato scoop on a dark ceramic plate, dustings of matcha powder, zen-like studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVeKp5oKJHDPz4WA0U8imJf2dTy4uzXnfdjCwAqOlewroZjjs25hZNjGgYY3SvKG-o9TRR2l-At3d05vZF8XWQwFXIosbtvohcT2-Du8xil3djgk14-Xzzf1Zq5-Y8md_CSiOZKdCnfTTCM_LR9SSGtkE7PwhKPr-bFKDM3f9TsbRG9puxCoxnFsLtmldaqmbNiCHyKOtLHPHyeD810zpTW6V3eisnXEKteY3p6ro-L0mIRVzKFSiB0R_0C8yfnh8396Yc4-Z5_rY"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-2xl font-black font-headline">Matcha Muse</h3>
+<span class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full text-xs font-bold uppercase">Power</span>
+</div>
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold text-sm">5.0 (800+ reviews)</span>
+</div>
+<div class="grid grid-cols-2 gap-4 pt-4 border-t border-surface-container">
+<div>
+<div class="text-xs font-bold uppercase text-on-surface-variant">Protein</div>
+<div class="text-lg font-black text-primary">16g</div>
+</div>
+<div>
+<div class="text-xs font-bold uppercase text-on-surface-variant">Calories</div>
+<div class="text-lg font-black text-primary">125</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Dark Cocoa Dream -->
+<div class="group relative bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-2 mt-8 lg:mt-12">
+<div class="h-80 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Rich dark chocolate gelato with chocolate shavings and sea salt, dramatic low-key lighting, indulgent texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_fV0RM-5wscjh6yAtZmR6u-2vGlnlFNR71634b5QxtYiPlaCcJU388jcWvuuP-BU2vS5Douix7FG5ICjIIVUx9GD04etGuTFCMFojTzo1Fcxm6L3KdOmb9Bab6Vabm76yVUNObV-RjO0d13HmLs_5KB5f7yG0c2sNl5KbNopf1JupyLzGPbBkbu1ypCPrrZPo51AzfZnV83QYW_GSx-DuP2XC5uhsyklcXAbXNx-gWWU7aeXY9PKil1mq3KyvN_i0i6sxjJlCC1g"/>
+</div>
+<div class="p-8">
+<h3 class="text-2xl font-black font-headline mb-4">Dark Cocoa</h3>
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold text-sm">4.9 (3k+ reviews)</span>
+</div>
+<div class="grid grid-cols-2 gap-4 pt-4 border-t border-surface-container">
+<div>
+<div class="text-xs font-bold uppercase text-on-surface-variant">Protein</div>
+<div class="text-lg font-black text-primary">15g</div>
+</div>
+<div>
+<div class="text-xs font-bold uppercase text-on-surface-variant">Calories</div>
+<div class="text-lg font-black text-primary">130</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Comparison: Why We Win -->
+<section class="py-24 px-6 max-w-7xl mx-auto">
+<h2 class="text-5xl font-black font-headline tracking-tighter text-center mb-16">The Comparison</h2>
+<div class="grid md:grid-cols-3 gap-6">
+<!-- Feature 1: Protein -->
+<div class="bg-surface-container-high p-10 rounded-xl relative overflow-hidden group">
+<div class="absolute -right-10 -top-10 w-40 h-40 juicy-gradient rounded-full blur-3xl opacity-20 group-hover:opacity-40 transition-opacity"></div>
+<div class="relative z-10">
+<div class="w-12 h-12 rounded-full juicy-gradient flex items-center justify-center text-white mb-6">
+<span class="material-symbols-outlined">fitness_center</span>
+</div>
+<h4 class="text-2xl font-black font-headline mb-4 uppercase">Muscle Fuel</h4>
+<div class="flex items-end gap-2 mb-2">
+<span class="text-5xl font-black text-primary">15g</span>
+<span class="text-on-surface-variant font-bold pb-1">Protein</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden mb-6">
+<div class="bg-primary h-full w-full"></div>
+</div>
+<p class="text-sm font-bold text-on-surface-variant uppercase tracking-widest">Industry Average: 3g</p>
+</div>
+</div>
+<!-- Feature 2: Sugar -->
+<div class="bg-surface-container-high p-10 rounded-xl relative overflow-hidden group">
+<div class="absolute -right-10 -top-10 w-40 h-40 matcha-gradient rounded-full blur-3xl opacity-20 group-hover:opacity-40 transition-opacity"></div>
+<div class="relative z-10">
+<div class="w-12 h-12 rounded-full matcha-gradient flex items-center justify-center text-white mb-6">
+<span class="material-symbols-outlined">eco</span>
+</div>
+<h4 class="text-2xl font-black font-headline mb-4 uppercase">No Guilt</h4>
+<div class="flex items-end gap-2 mb-2">
+<span class="text-5xl font-black text-tertiary">2g</span>
+<span class="text-on-surface-variant font-bold pb-1">Net Sugar</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden mb-6">
+<div class="bg-tertiary h-full w-1/4"></div>
+</div>
+<p class="text-sm font-bold text-on-surface-variant uppercase tracking-widest">Industry Average: 24g</p>
+</div>
+</div>
+<!-- Feature 3: Taste -->
+<div class="bg-surface-container-high p-10 rounded-xl relative overflow-hidden group">
+<div class="absolute -right-10 -top-10 w-40 h-40 mango-gradient rounded-full blur-3xl opacity-20 group-hover:opacity-40 transition-opacity"></div>
+<div class="relative z-10">
+<div class="w-12 h-12 rounded-full mango-gradient flex items-center justify-center text-white mb-6">
+<span class="material-symbols-outlined">sentiment_very_satisfied</span>
+</div>
+<h4 class="text-2xl font-black font-headline mb-4 uppercase">Pure Joy</h4>
+<div class="flex items-end gap-2 mb-2">
+<span class="text-5xl font-black text-secondary">100%</span>
+<span class="text-on-surface-variant font-bold pb-1">Artisanal</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden mb-6">
+<div class="bg-secondary h-full w-full"></div>
+</div>
+<p class="text-sm font-bold text-on-surface-variant uppercase tracking-widest">Industry Average: Synthetic</p>
+</div>
+</div>
+</div>
+</section>
+<!-- High-Contrast Comparison Table -->
+<section class="py-24 px-6">
+<div class="max-w-4xl mx-auto bg-inverse-surface text-on-primary rounded-xl overflow-hidden shadow-2xl">
+<div class="p-12 text-center">
+<h2 class="text-4xl font-black font-headline mb-4">Lush vs. The World</h2>
+<p class="text-inverse-on-surface">We don't just compete, we redefine the bowl.</p>
+</div>
+<div class="px-6 pb-12">
+<table class="w-full text-left">
+<thead>
+<tr class="border-b border-white/10">
+<th class="py-6 font-bold uppercase tracking-widest text-xs">Features</th>
+<th class="py-6 font-black text-primary text-center">Lush Gelato</th>
+<th class="py-6 font-bold text-white/50 text-center">Regular Brands</th>
+</tr>
+</thead>
+<tbody>
+<tr class="border-b border-white/5">
+<td class="py-6 font-bold">Organic Grass-fed Dairy</td>
+<td class="py-6 text-center"><span class="material-symbols-outlined text-tertiary-fixed">check_circle</span></td>
+<td class="py-6 text-center"><span class="material-symbols-outlined text-white/20">cancel</span></td>
+</tr>
+<tr class="border-b border-white/5">
+<td class="py-6 font-bold">Zero Artificial Sweeteners</td>
+<td class="py-6 text-center"><span class="material-symbols-outlined text-tertiary-fixed">check_circle</span></td>
+<td class="py-6 text-center"><span class="material-symbols-outlined text-white/20">cancel</span></td>
+</tr>
+<tr class="border-b border-white/5">
+<td class="py-6 font-bold">High Bioavailable Protein</td>
+<td class="py-6 text-center font-black text-primary">15g+</td>
+<td class="py-6 text-center text-white/40">2g-4g</td>
+</tr>
+<tr>
+<td class="py-6 font-bold">Slow-churned Texture</td>
+<td class="py-6 text-center"><span class="material-symbols-outlined text-tertiary-fixed">check_circle</span></td>
+<td class="py-6 text-center"><span class="material-symbols-outlined text-white/20">cancel</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 px-6 text-center max-w-7xl mx-auto">
+<div class="bg-primary text-on-primary rounded-xl p-20 relative overflow-hidden">
+<div class="absolute inset-0 opacity-20">
+<img class="w-full h-full object-cover" data-alt="Abstract colorful swirls of mixed gelato flavors, macro photography, vibrant textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOT_Z1ez71RHoGbI1WvFGWHlbB8JCLA4hiZrmjnrIjjKxtXLx3bzOceJ8RSIpeQ07vcnVqmLKBHdpdz2YQKY5S7fwOtigTQVxqYThn1jZ3jN-VgjEquxRL10S8rWgaGN13ssMaLsNiUNgWqnFhPuMe42m-YH0JV0CZOcHoUdjhevEgyrBzzQlYOaCe-RUZQiNRse1_4DWln9snZjQ_XbIwdhlhXX4bQSIPoICvc_BLQrJNUA6wOIN5Qw41_sSVPDsCxp30PsXzCWQ"/>
+</div>
+<div class="relative z-10">
+<h2 class="text-5xl md:text-7xl font-black font-headline tracking-tighter mb-8">Ready for a <span class="text-secondary-container">Lush</span> Life?</h2>
+<p class="text-xl mb-12 max-w-2xl mx-auto font-medium">Join 50,000+ gelato lovers who made the switch to the juicy side.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<button class="bg-white text-primary px-10 py-5 rounded-full font-black text-xl hover:scale-105 transition-transform shadow-xl">Shop All Flavors</button>
+<button class="bg-transparent border-2 border-white text-white px-10 py-5 rounded-full font-black text-xl hover:bg-white/10 transition-colors">Find a Store</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-zinc-50 dark:bg-zinc-900 rounded-t-[3rem] mt-20">
+<div class="flex flex-col items-center justify-center py-16 px-6 text-center max-w-7xl mx-auto">
+<div class="text-3xl font-black text-[#FF4D8D] mb-4 font-headline">Lush Gelato</div>
+<div class="flex gap-8 mb-10 font-label text-sm uppercase tracking-widest text-zinc-500">
+<a class="hover:text-[#FF4D8D] transition-colors hover:-translate-y-1 duration-300" href="#">Instagram</a>
+<a class="hover:text-[#FF4D8D] transition-colors hover:-translate-y-1 duration-300" href="#">TikTok</a>
+<a class="hover:text-[#FF4D8D] transition-colors hover:-translate-y-1 duration-300" href="#">Pinterest</a>
+</div>
+<div class="flex gap-6 mb-12 font-label text-sm uppercase tracking-widest text-zinc-500">
+<a class="hover:text-[#FF4D8D] transition-colors" href="#">Privacy</a>
+<a class="hover:text-[#FF4D8D] transition-colors" href="#">Terms</a>
+</div>
+<p class="font-label text-sm uppercase tracking-widest text-zinc-500">© 2024 Lush Gelato. Stay Juicy.</p>
+</div>
+</footer>
+<!-- Mobile Navigation Suppressed as per "Destination" Rule for focus -->
+</body></html>
